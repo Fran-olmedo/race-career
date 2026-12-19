@@ -74,9 +74,10 @@ Communication at **9600 baud**, one message per line.
 
 ```
 .
-├── arduino/        # Arduino sketch (main.ino)
-├── backend/        # Node.js server that talks to the serial port
-└── frontend/       # Web interface
+├──pantalla-carreras/
+    ├── arduino/        # Sketch del Arduino (main.ino)
+    ├── backend/        # Servidor Node.js que se comunica con el puerto serial
+    └── frontend/       # Interfaz web
 ```
 
 
