@@ -79,7 +79,7 @@ Communication at **9600 baud**, one message per line.
 └── frontend/       # Web interface
 ```
 
-> Adjust the folder names to match your repository.
+
 
 ## Installation and usage
 
