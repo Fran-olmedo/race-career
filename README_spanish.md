@@ -72,12 +72,13 @@ Comunicación a **9600 baudios**, un mensaje por línea.
 
 ```
 .
-├── arduino/        # Sketch del Arduino (main.ino)
-├── backend/        # Servidor Node.js que se comunica con el puerto serial
-└── frontend/       # Interfaz web
+├──pantalla-carreras/
+    ├── arduino/        # Sketch del Arduino (main.ino)
+    ├── backend/        # Servidor Node.js que se comunica con el puerto serial
+    └── frontend/       # Interfaz web
 ```
 
-> Ajustá los nombres de las carpetas a los de tu repositorio.
+
 
 ## Instalación y uso
 
